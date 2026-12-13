@@ -27,7 +27,7 @@ Crio aplicações web e soluções de e-commerce, trabalhando da interface ao ba
 
 ## 📊 Métricas do GitHub
 
-<p align="dis">
+<p align="center">
   <a href="https://github.com/gilberto-dev-silva">
     <img height="180" src="https://github-readme-stats.vercel.app/api?username=gilberto-dev-silva&show_icons=true&include_all_commits=true&title_color=492083&text_color=24172D&icon_color=F06181&border_color=DDD2E8&bg_color=FBF9FD" alt="Estatísticas públicas do GitHub de Gilberto Silva" />
   </a>
